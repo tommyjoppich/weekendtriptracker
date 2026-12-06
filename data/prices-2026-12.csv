@@ -15219,3 +15219,963 @@ run_id,checked_at_local,dest,city,state,tier,weekend,depart_date,depart_day,retu
 2026-12-06T00:43Z,2026-12-05 18:43,CRW,Charleston,WV,state,2027-02-04,2027-02-05,Fri,2027-02-07,ok,504,504,0,Fri 14:35→17:27,1,
 2026-12-06T00:43Z,2026-12-05 18:43,CRW,Charleston,WV,state,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
 2026-12-06T00:43Z,2026-12-05 18:43,CRW,Charleston,WV,state,2027-02-11,2027-02-12,Fri,2027-02-14,ok,441,441,0,Fri 14:39→17:35,1,
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DEN,Denver,CO,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,415,415,0,Thu 18:15→21:18,2,
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,747,,1,Fri 06:50→11:40,2,
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,430,430,0,Fri 08:40→11:42,4,
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,415,415,0,Thu 18:15→21:18,2,
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAD,Washington Dulles,VA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,397,397,0,Thu 18:18→21:53,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,397,397,0,Thu 18:18→21:53,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,438,438,0,Thu 18:15→21:45,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BOS,Boston,MA,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,438,438,0,Fri 07:00→10:25,5,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,737,737,0,Thu 20:30→23:34,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,737,737,0,Fri 07:15→10:18,6,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,737,737,0,Thu 20:00→23:06,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,737,737,0,Fri 07:01→10:04,6,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,712,712,0,Thu 20:00→23:06,2,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,712,712,0,Fri 11:17→14:24,6,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,580,580,0,Thu 20:00→23:06,2,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,580,580,0,Fri 14:22→17:22,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,478,478,0,Thu 20:20→23:27,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,493,493,0,Fri 07:00→10:03,6,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,589,589,0,Thu 20:20→23:27,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,508,,1,Fri 10:47→18:21,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,478,478,0,Thu 20:20→23:27,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,493,493,0,Fri 07:00→10:03,6,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,493,493,0,Fri 07:00→10:03,6,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,513,,1,Fri 08:45→15:42,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,547,547,0,Thu 20:30→23:41,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHX,Phoenix,AZ,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,531,531,0,Thu 18:08→21:22,1,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,531,531,0,Fri 06:25→09:29,4,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,531,531,0,Thu 18:00→21:17,2,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,392,392,0,Thu 18:15→21:32,1,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,377,377,0,Fri 06:50→09:57,4,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,377,377,0,Thu 18:15→21:32,1,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,377,377,0,Fri 06:50→09:57,4,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,377,377,0,Thu 18:15→21:32,1,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,377,377,0,Fri 06:50→09:57,4,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,447,447,0,Thu 18:25→21:39,1,
+2026-12-06T13:43Z,2026-12-06 07:43,ATL,Atlanta,GA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,621,621,0,Fri 10:56→14:55,5,
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,709,709,0,Fri 06:00→09:52,5,
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,461,461,0,Thu 18:05→21:59,3,
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,481,481,0,Thu 18:05→21:59,3,
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,481,481,0,Fri 09:13→13:14,4,
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,508,508,0,Fri 07:08→11:01,4,
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,508,508,0,Fri 07:08→11:01,4,
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,461,461,0,Fri 07:08→11:01,4,
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,TPA,Tampa,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,697,,1,Thu 18:43→00:43,2,
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,667,667,0,Thu 19:59→22:49,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,866,,1,Thu 21:20→09:39,2,
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,678,,1,Thu 20:20→09:41,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,678,,1,Thu 20:20→09:40,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,507,,1,Fri 09:02→14:36,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,708,,1,Thu 21:53→09:36,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PDX,Portland,OR,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,604,604,0,Thu 18:25→21:39,2,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,571,571,0,Fri 10:45→13:57,6,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,571,571,0,Fri 10:25→13:35,4,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,571,571,0,Thu 18:25→21:34,3,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,437,437,0,Thu 18:24→21:33,2,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,437,437,0,Thu 18:24→21:33,2,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,462,,1,Fri 08:40→14:14,3,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,437,437,0,Thu 18:24→21:33,2,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,452,452,0,Fri 14:37→17:43,5,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,437,437,0,Thu 18:25→21:32,3,
+2026-12-06T13:43Z,2026-12-06 07:43,RDU,Raleigh-Durham,NC,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,452,452,0,Fri 10:31→13:41,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,591,591,0,Thu 18:05→20:38,3,
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,591,591,0,Fri 07:15→09:46,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,591,591,0,Thu 18:10→20:42,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,565,565,0,Thu 18:10→20:42,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,457,457,0,Fri 07:20→10:02,5,
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,442,442,0,Thu 19:55→22:24,3,
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,457,457,0,Fri 07:20→10:02,5,
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CMH,Columbus,OH,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,457,457,0,Fri 07:15→09:50,6,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,745,745,0,Thu 19:45→22:52,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,755,,1,Fri 05:45→10:51,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,755,,1,Fri 05:30→10:51,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,907,,1,Thu 21:43→08:30,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,734,,2,Thu 22:00→10:51,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,574,574,0,Thu 19:59→23:13,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,599,,1,Fri 05:30→10:48,6,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,574,574,0,Thu 19:59→23:13,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,574,574,0,Thu 19:59→23:13,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAT,San Antonio,TX,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,934,,1,Fri 07:37→17:56,4,
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,1171,,2,Thu 20:13→13:10,2,
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,1061,,2,Fri 08:50→22:58,4,
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,996,,1,Thu 20:20→13:11,4,
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,936,,2,Fri 17:45→11:59,4,
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,912,,1,Thu 20:15→11:59,3,
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,912,,1,Thu 20:15→11:59,3,
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,996,,1,Fri 15:35→13:11,3,
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,OGG,Maui,HI,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,1038,,2,Fri 17:59→13:05,5,
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IAH,Houston,TX,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,637,637,0,Thu 19:57→22:45,2,
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAX,Los Angeles,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,519,519,0,Fri 07:10→09:22,6,
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,504,504,0,Thu 20:20→22:37,1,
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,519,519,0,Fri 07:10→09:22,6,
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,504,504,0,Thu 18:20→20:39,4,
+2026-12-06T13:43Z,2026-12-06 07:43,LAS,Las Vegas,NV,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,529,606,1,Fri 16:25→22:19,6,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,527,597,1,Thu 18:43→00:19,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,527,,1,Fri 10:55→14:55,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,467,467,0,Thu 20:13→22:55,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,447,447,0,Thu 20:13→22:53,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,457,,1,Fri 07:37→13:43,8,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,560,560,0,Thu 20:13→22:55,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,570,,1,Fri 15:35→20:17,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,357,357,0,Thu 19:55→22:37,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,367,,1,Fri 12:45→17:11,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,357,357,0,Thu 19:55→22:37,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,367,463,1,Fri 16:55→22:41,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,357,357,0,Thu 19:55→22:37,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,357,357,0,Thu 19:55→22:37,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,SAN,San Diego,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,431,,1,Fri 15:47→00:26,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,642,642,0,Thu 18:05→19:44,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,302,302,0,Thu 18:10→19:53,3,
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,302,302,0,Thu 18:10→19:53,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,302,302,0,Thu 18:10→19:53,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,302,302,0,Thu 18:10→19:53,3,
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,317,317,0,Fri 07:11→08:49,3,
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,302,302,0,Thu 21:54→23:30,1,
+2026-12-06T13:43Z,2026-12-06 07:43,MSP,Minneapolis,MN,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,740,840,1,Thu 21:50→09:54,2,
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,662,,1,Thu 21:43→10:55,3,
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,697,697,0,Fri 10:36→14:58,3,
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,793,,1,Fri 13:00→20:39,3,
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,398,,1,Fri 16:30→23:57,3,
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,FLL,Fort Lauderdale,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,675,,1,Fri 10:55→15:10,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,665,665,0,Thu 20:10→22:58,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,675,,1,Fri 14:47→19:23,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,745,,1,Fri 10:47→15:24,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,567,567,0,Thu 20:30→23:17,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,571,664,1,Fri 10:47→15:02,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,557,,1,Fri 10:47→15:02,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,542,542,0,Thu 20:30→23:17,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,615,615,0,Thu 20:30→23:17,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,616,616,0,Fri 15:55→18:43,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,668,684,1,Thu 21:53→09:19,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SLC,Salt Lake City,UT,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,662,664,1,Fri 07:00→11:26,6,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2026-12-10,2026-12-10,Thu,2026-12-13,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,647,647,0,Fri 06:50→10:05,3,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,657,,1,Thu 18:10→00:19,1,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,647,647,0,Fri 11:20→14:50,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,890,,1,Thu 21:43→10:46,1,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,626,626,0,Fri 14:02→17:22,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,452,452,0,Fri 13:59→17:23,3,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,452,452,0,Fri 06:24→09:43,3,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,452,452,0,Fri 06:25→09:44,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLT,Charlotte,NC,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,623,623,0,Fri 10:26→12:40,5,
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,621,621,0,Fri 13:55→16:13,2,
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,558,558,0,Thu 18:25→20:51,3,
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,558,558,0,Fri 13:55→16:13,2,
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,452,452,0,Thu 18:25→20:51,3,
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,452,452,0,Fri 13:55→16:13,2,
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,437,437,0,Fri 10:25→12:43,5,
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,437,437,0,Fri 15:35→17:56,3,
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,IND,Indianapolis,IN,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,709,709,0,Thu 19:55→22:41,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,719,,1,Fri 10:55→17:46,6,
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,709,709,0,Thu 19:50→22:46,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,719,,1,Fri 16:30→21:14,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,607,,1,Fri 13:30→18:06,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,592,,1,Thu 18:05→23:44,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,592,,1,Thu 18:05→23:44,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,SMF,Sacramento,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2026-12-10,2026-12-10,Thu,2026-12-13,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,795,795,0,Fri 15:35→19:39,2,
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,673,673,0,Fri 15:35→19:29,2,
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,673,673,0,Fri 15:35→19:29,2,
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,673,673,0,Fri 15:35→19:29,2,
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,673,673,0,Fri 15:35→19:29,2,
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,ANC,Anchorage,AK,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,673,673,0,Fri 15:42→19:53,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,633,633,0,Thu 18:25→21:38,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,633,633,0,Fri 06:50→09:44,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,633,633,0,Fri 07:15→10:19,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,477,477,0,Thu 18:20→21:32,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,492,492,0,Fri 11:17→14:24,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,477,477,0,Thu 18:20→21:32,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,477,477,0,Thu 18:20→21:32,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,492,492,0,Fri 11:17→14:24,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,477,477,0,Thu 18:20→21:32,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,492,492,0,Fri 11:17→14:24,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BWI,Baltimore,MD,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,492,492,0,Fri 07:00→10:03,4,
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,491,491,0,Fri 06:00→09:11,5,
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,EWR,Newark / New York,NJ,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,447,447,0,Fri 10:00→13:29,8,
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,447,447,0,Fri 10:00→13:29,8,
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,447,447,0,Fri 10:00→13:29,8,
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,447,447,0,Fri 10:00→13:29,8,
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,LGA,New York LaGuardia,NY,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,515,,1,Thu 18:10→00:59,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,600,600,0,Thu 19:45→23:40,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MCO,Orlando,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,525,525,0,Thu 19:45→22:45,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,525,525,0,Thu 19:45→22:50,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,525,525,0,Fri 15:35→18:40,5,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,525,525,0,Thu 19:45→22:50,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,535,,1,Fri 05:30→11:15,5,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,665,,1,Thu 20:12→11:15,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,449,449,0,Thu 19:58→23:03,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,491,,1,Fri 05:30→11:14,3,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,449,449,0,Thu 19:58→23:03,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,491,,1,Fri 10:30→15:20,4,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,449,449,0,Thu 19:58→23:03,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,491,,1,Fri 05:30→11:14,3,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,449,449,0,Thu 19:58→23:03,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,491,,1,Fri 05:30→11:14,3,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,449,449,0,Thu 19:58→23:03,2,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,496,496,0,Thu 20:20→23:27,3,
+2026-12-06T13:43Z,2026-12-06 07:43,AUS,Austin,TX,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,491,,1,Fri 15:58→21:35,4,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,577,577,0,Thu 18:10→20:46,3,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,577,577,0,Fri 07:00→09:39,4,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,577,577,0,Thu 19:45→22:28,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,577,577,0,Fri 14:54→17:34,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,549,549,0,Thu 19:45→22:28,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,549,549,0,Fri 14:54→17:34,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,434,434,0,Fri 14:54→17:34,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,362,362,0,Thu 19:55→22:24,3,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,362,362,0,Thu 19:55→22:24,3,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,377,377,0,Fri 14:25→17:07,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,362,362,0,Thu 19:55→22:24,3,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,377,377,0,Fri 14:25→17:07,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,377,377,0,Fri 14:25→17:07,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DTW,Detroit,MI,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,882,882,0,Thu 18:20→22:43,1,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,418,646,1,Fri 05:00→14:28,3,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,647,647,0,Fri 07:03→11:24,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,788,788,0,Thu 18:24→22:50,3,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,788,788,0,Fri 12:40→17:06,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,577,,1,Fri 07:05→14:37,3,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,552,552,0,Thu 18:19→22:45,1,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,567,567,0,Fri 12:58→17:25,6,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,552,552,0,Thu 18:19→22:45,1,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,573,,1,Fri 08:58→16:38,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MIA,Miami,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,584,780,1,Fri 07:50→18:03,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,1271,1271,0,Thu 20:20→22:54,1,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,621,621,0,Thu 19:54→22:45,3,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,631,,1,Fri 14:22→20:29,5,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,628,,1,Fri 07:40→13:14,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,461,461,0,Fri 07:00→09:34,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,752,,1,Thu 19:50→11:04,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,556,,1,Fri 07:25→13:14,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,575,,1,Fri 17:58→23:15,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,637,637,0,Fri 07:00→09:34,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,644,644,0,Thu 19:45→22:24,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MSY,New Orleans,LA,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,679,,1,Fri 17:59→08:37,4,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,619,619,0,Fri 17:54→20:41,6,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,609,609,0,Thu 21:20→23:59,4,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,513,513,0,Thu 21:20→23:59,4,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,442,442,0,Thu 18:15→21:00,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,442,442,0,Thu 18:15→21:00,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,442,442,0,Thu 18:15→21:00,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,442,442,0,Thu 18:15→21:00,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,457,457,0,Fri 06:29→09:19,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,442,442,0,Thu 18:15→21:00,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,457,457,0,Fri 06:29→09:19,5,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,442,442,0,Thu 21:21→23:59,4,
+2026-12-06T13:43Z,2026-12-06 07:43,PIT,Pittsburgh,PA,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,457,457,0,Fri 06:50→09:31,3,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,615,615,0,Thu 21:45→22:59,2,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,615,615,0,Fri 09:00→10:42,6,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,577,577,0,Fri 09:00→10:42,6,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,413,413,0,Thu 19:51→21:22,2,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,413,413,0,Fri 09:00→10:42,6,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,317,317,0,Fri 08:55→10:35,5,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,302,302,0,Thu 20:10→21:37,3,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,317,317,0,Fri 08:55→10:35,5,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,317,317,0,Fri 15:35→17:13,5,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,302,302,0,Thu 20:10→21:37,2,
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,STL,St. Louis,MO,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,317,317,0,Fri 13:11→14:45,6,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,1127,,2,Fri 13:45→20:53,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,852,852,0,Thu 19:45→22:45,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,862,,1,Fri 08:40→13:20,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,712,712,0,Thu 19:45→22:45,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,681,681,0,Thu 19:45→22:45,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,766,,1,Fri 08:40→13:20,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,674,,1,Thu 20:20→13:22,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,569,569,0,Fri 09:07→12:09,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,674,,1,Thu 20:20→13:22,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,569,569,0,Fri 09:07→12:09,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,756,,1,Thu 20:20→13:22,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,569,569,0,Fri 09:07→12:09,2,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,569,569,0,Fri 09:07→12:09,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SJC,San Jose,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,563,563,0,Thu 18:20→22:28,3,
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,639,841,1,Fri 06:50→15:29,8,
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,508,508,0,Thu 18:20→22:29,4,
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,523,523,0,Fri 13:01→17:07,2,
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,523,523,0,Fri 13:01→17:07,6,
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,525,525,0,Thu 18:20→22:29,4,
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,582,582,0,Thu 18:20→22:29,3,
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,RSW,Fort Myers,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,579,579,0,Thu 18:20→21:40,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,589,,1,Fri 16:00→23:44,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,579,579,0,Thu 18:14→21:36,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,589,,1,Fri 08:52→14:05,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,518,518,0,Thu 18:14→21:36,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,477,477,0,Thu 18:15→21:37,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,477,477,0,Thu 18:15→21:37,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,492,492,0,Fri 10:51→14:14,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,477,477,0,Thu 18:15→21:36,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BDL,Hartford,CT,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2026-12-10,2026-12-10,Thu,2026-12-13,ok,751,751,0,Thu 21:20→23:15,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2026-12-10,2026-12-11,Fri,2026-12-13,ok,751,751,0,Fri 10:25→12:30,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2026-12-17,2026-12-17,Thu,2026-12-20,ok,947,,1,Thu 21:43→09:48,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2026-12-24,2026-12-24,Thu,2026-12-27,ok,840,,1,Thu 21:43→09:48,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2026-12-24,2026-12-25,Fri,2026-12-27,ok,646,646,0,Fri 10:30→12:35,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2026-12-31,2027-01-01,Fri,2027-01-03,ok,515,515,0,Fri 10:30→12:35,4,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-01-07,2027-01-08,Fri,2027-01-10,ok,452,452,0,Fri 15:35→17:43,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-01-28,2027-01-28,Thu,2027-01-31,ok,437,437,0,Thu 21:30→23:45,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-01-28,2027-01-29,Fri,2027-01-31,ok,452,452,0,Fri 10:25→12:31,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-02-04,2027-02-04,Thu,2027-02-07,ok,437,437,0,Thu 21:29→23:44,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-02-11,2027-02-11,Thu,2027-02-14,ok,437,437,0,Thu 21:35→23:43,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BHM,Birmingham,AL,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,566,566,0,Fri 12:40→15:35,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SFO,San Francisco,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,477,477,0,Thu 18:00→21:05,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,477,477,0,Thu 18:00→21:05,2,
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DCA,Washington National,VA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,502,,1,Thu 18:05→00:56,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,497,497,0,Fri 09:00→11:47,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,502,,1,Thu 18:05→00:56,1,
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,497,497,0,Fri 09:00→11:47,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SEA,Seattle,WA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,549,549,0,Fri 07:00→09:39,5,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,580,580,0,Thu 20:03→22:52,1,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,469,469,0,Fri 07:00→09:47,4,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,509,509,0,Fri 07:00→09:47,4,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,508,508,0,Thu 20:03→22:52,1,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,493,493,0,Fri 07:00→09:47,4,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,437,437,0,Thu 19:55→22:44,1,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,437,437,0,Fri 07:00→09:47,4,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,437,437,0,Thu 19:55→22:44,1,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,437,437,0,Fri 07:00→09:47,4,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,437,437,0,Thu 19:55→22:44,1,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,437,437,0,Fri 07:00→09:47,3,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,437,437,0,Thu 19:55→22:44,1,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,437,437,0,Fri 07:00→09:47,3,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,457,457,0,Thu 20:09→23:02,1,
+2026-12-06T13:43Z,2026-12-06 07:43,DFW,Dallas,TX,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,639,639,0,Thu 18:25→21:39,2,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,623,623,0,Thu 18:26→21:41,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,623,623,0,Fri 07:30→10:35,4,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,520,520,0,Thu 18:26→21:41,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,423,423,0,Thu 18:25→21:40,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,423,423,0,Fri 08:50→12:04,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,423,423,0,Thu 18:25→21:40,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,423,423,0,Fri 08:50→12:04,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,423,423,0,Thu 18:25→21:40,1,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,423,423,0,Fri 08:50→12:04,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-02-04,2027-02-05,Fri,2027-02-07,ok,423,423,0,Fri 08:50→12:04,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PHL,Philadelphia,PA,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,423,423,0,Fri 07:05→10:10,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,743,743,0,Thu 19:55→22:30,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,743,743,0,Fri 08:50→11:37,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,ok,594,,1,Fri 06:00→12:10,6,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,705,705,0,Thu 19:45→22:27,4,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,715,,1,Fri 10:47→17:31,5,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,539,539,0,Fri 16:15→18:58,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,549,,1,Fri 05:30→11:30,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,539,539,0,Thu 19:53→22:30,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,612,612,0,Thu 19:45→22:29,3,
+2026-12-06T13:43Z,2026-12-06 07:43,SNA,Orange County,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,582,,1,Fri 12:51→20:28,5,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,545,545,0,Thu 21:40→23:20,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,545,545,0,Thu 18:10→20:05,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,542,542,0,Thu 18:10→20:05,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,483,483,0,Thu 18:10→20:05,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,483,483,0,Fri 08:40→10:35,5,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,442,442,0,Thu 19:45→21:26,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,466,466,0,Fri 12:29→14:21,2,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,442,442,0,Thu 18:20→20:15,3,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,492,532,1,Fri 08:40→13:38,5,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,442,442,0,Thu 21:45→23:30,1,
+2026-12-06T13:43Z,2026-12-06 07:43,BNA,Nashville,TN,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,591,591,0,Fri 05:50→08:19,6,
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,565,565,0,Thu 18:20→20:53,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,636,,1,Thu 21:36→09:48,3,
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-01-07,2027-01-08,Fri,2027-01-10,ok,317,317,0,Fri 07:30→10:03,3,
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,302,302,0,Thu 19:55→22:28,3,
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,317,317,0,Fri 07:30→10:05,5,
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,302,302,0,Thu 18:10→20:43,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,302,302,0,Thu 19:55→22:28,4,
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,CLE,Cleveland,OH,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,317,317,0,Fri 07:15→09:41,5,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2026-12-10,2026-12-11,Fri,2026-12-13,ok,613,613,0,Fri 07:00→08:56,5,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2026-12-24,2026-12-24,Thu,2026-12-27,ok,581,581,0,Thu 19:54→21:46,3,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,468,468,0,Fri 07:15→09:13,5,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,402,402,0,Thu 19:55→21:46,2,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-01-14,2027-01-15,Fri,2027-01-17,ok,417,417,0,Fri 07:05→09:06,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,417,417,0,Fri 07:05→09:06,5,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-01-28,2027-01-28,Thu,2027-01-31,ok,402,402,0,Thu 19:55→21:46,1,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-01-28,2027-01-29,Fri,2027-01-31,ok,417,417,0,Fri 07:05→09:06,5,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,402,402,0,Thu 19:55→21:46,1,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,402,402,0,Thu 19:55→21:45,4,
+2026-12-06T13:43Z,2026-12-06 07:43,MCI,Kansas City,MO,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,521,521,0,Fri 12:40→14:20,5,
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2026-12-10,2026-12-10,Thu,2026-12-13,ok,1134,,1,Thu 20:07→16:28,4,
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,1106,,1,Fri 07:37→15:17,5,
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2026-12-31,2026-12-31,Thu,2027-01-03,ok,1189,,2,Thu 20:13→13:06,3,
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-02-04,2027-02-04,Thu,2027-02-07,ok,925,,1,Thu 18:05→13:13,4,
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,1271,,1,Thu 21:28→14:30,2,
+2026-12-06T13:43Z,2026-12-06 07:43,HNL,Honolulu,HI,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,1041,,1,Fri 06:05→14:26,4,
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-06T13:43Z,2026-12-06 07:43,PBI,West Palm Beach,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2026-12-10,2026-12-10,Thu,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2026-12-10,2026-12-11,Fri,2026-12-13,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,ok,663,,1,Fri 12:40→17:53,5,
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,ok,832,,1,Fri 06:00→10:31,5,
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,ok,659,,1,Thu 20:20→11:14,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,ok,1002,,1,Thu 20:15→10:05,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,ok,695,,1,Thu 20:20→11:14,3,
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,580,,1,Fri 13:30→20:37,5,
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,ok,663,663,0,Thu 19:55→22:33,2,
+2026-12-06T13:43Z,2026-12-06 07:43,PSP,Palm Springs,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,ok,739,,1,Fri 16:45→22:30,4,

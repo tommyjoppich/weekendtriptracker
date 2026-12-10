@@ -1,60 +1,57 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-09 07:43 Chicago time · run 128 · 1400 searches this run_
+_Updated 2026-12-09 18:43 Chicago time · run 129 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
-
-> ⚠️ 340 of 1400 searches failed this run — Google may be throttling the bot. Missing prices are filled from the previous check.
 
 ## 🔥 Deals right now
 
 | Destination | Weekend | Price | Typical | Off | Flight |
 |---|---|---|---|---|---|
-| Miami, FL (MIA) | Dec 17–20 | **$418** | $591 | 29% | Fri 05:00→13:28 1 stop |
-| Wichita, KS (ICT) | Jan 21–24 | **$335** | $473 | 29% | Thu 21:20→23:30 nonstop (+5 more weekends) |
-| San Diego, CA (SAN) | Feb 4–7 | **$357** | $501 | 29% | Thu 19:55→22:37 nonstop (+4 more weekends) |
-| Fort Lauderdale, FL (FLL) | Jan 7–10 | **$332** | $454 | 27% | Thu 18:10→22:28 nonstop (+1 more weekend) |
-| Manchester, NH (MHT) | Jan 7–10 | **$522** | $705 | 26% | Fri 06:00→14:01 1 stop (+1 more weekend) |
-| St. Louis, MO (STL) | Jan 7–10 | **$300** | $402 | 25% | Thu 20:10→21:37 nonstop (+5 more weekends) |
-| Birmingham, AL (BHM) | Jan 28–31 | **$435** | $571 | 24% | Thu 21:30→23:45 nonstop (+4 more weekends) |
-| Minneapolis, MN (MSP) | Feb 4–7 | **$300** | $386 | 22% | Thu 18:10→19:53 nonstop (+4 more weekends) |
+| Wichita, KS (ICT) | Jan 28–31 | **$335** | $473 | 29% | Thu 21:20→23:30 nonstop (+5 more weekends) |
+| San Diego, CA (SAN) | Feb 4–7 | **$357** | $499 | 28% | Thu 19:55→22:37 nonstop (+4 more weekends) |
+| Manchester, NH (MHT) | Jan 21–24 | **$510** | $705 | 28% | Fri 06:00→14:01 1 stop (+2 more weekends) |
+| Fort Lauderdale, FL (FLL) | Jan 7–10 | **$332** | $454 | 27% | Thu 18:10→22:28 nonstop |
+| Miami, FL (MIA) | Dec 17–20 | **$435** | $591 | 26% | Fri 11:00→20:45 1 stop |
+| St. Louis, MO (STL) | Jan 7–10 | **$300** | $402 | 25% | Thu 20:10→21:37 nonstop (+4 more weekends) |
+| Birmingham, AL (BHM) | Jan 28–31 | **$435** | $570 | 24% | Thu 21:30→23:45 nonstop (+2 more weekends) |
+| Minneapolis, MN (MSP) | Jan 28–31 | **$300** | $386 | 22% | Thu 18:10→19:53 nonstop (+4 more weekends) |
 | New Orleans, LA (MSY) | Jan 7–10 | **$481** | $616 | 22% | Fri 07:25→13:14 1 stop |
-| Bozeman, MT (BZN) | Jan 7–10 | **$499** | $639 | 22% | Fri 09:10→11:49 nonstop |
-| Cleveland, OH (CLE) | Jan 7–10 | **$300** | $378 | 21% | Thu 18:10→20:43 nonstop (+4 more weekends) |
+| Cleveland, OH (CLE) | Jan 28–31 | **$300** | $378 | 21% | Thu 18:10→20:43 nonstop (+4 more weekends) |
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Minneapolis, MN (MSP) | **$300** | Feb 4–7 | Thu 18:10 | nonstop | -1% |
-| 2 | Cleveland, OH (CLE) | **$300** | Jan 7–10 | Thu 18:10 | nonstop | -1% |
+| 1 | Minneapolis, MN (MSP) | **$300** | Jan 28–31 | Thu 18:10 | nonstop | -1% |
+| 2 | Cleveland, OH (CLE) | **$300** | Jan 28–31 | Thu 18:10 | nonstop | -1% |
 | 3 | St. Louis, MO (STL) | **$300** | Jan 7–10 | Thu 20:10 | nonstop | -1% |
 | 4 | Fort Lauderdale, FL (FLL) | **$332** | Jan 7–10 | Thu 18:10 | nonstop | -7% |
-| 5 | Wichita, KS (ICT) | **$335** | Jan 14–17 | Thu 21:20 | nonstop | -20% |
+| 5 | Wichita, KS (ICT) | **$335** | Jan 28–31 | Thu 21:20 | nonstop | -20% |
 | 6 | San Diego, CA (SAN) | **$357** | Feb 4–7 | Thu 19:55 | nonstop | -18% |
-| 7 | Detroit, MI (DTW) | **$360** | Feb 4–7 | Thu 19:55 | nonstop | -1% |
-| 8 | Louisville, KY (SDF) | **$361** | Feb 11–14 | Thu 21:25 | nonstop | -4% |
-| 9 | Milwaukee, WI (MKE) | **$363** | Jan 21–24 | Thu 19:48 | nonstop | +8% |
-| 10 | Atlanta, GA (ATL) | **$377** | Feb 4–7 | Thu 18:15 | nonstop | +8% |
-| 11 | Omaha, NE (OMA) | **$380** | Jan 14–17 | Thu 19:50 | nonstop | -4% |
-| 12 | Washington Dulles, VA (IAD) | **$383** | Jan 7–10 | Thu 21:30 | 1 | +0% |
-| 13 | Boston, MA (BOS) | **$394** | Dec 31–Jan 3 | Thu 18:24 | nonstop | +6% |
-| 14 | Kansas City, MO (MCI) | **$400** | Jan 21–24 | Thu 19:55 | nonstop | -0% |
-| 15 | Des Moines, IA (DSM) | **$400** | Jan 21–24 | Thu 18:27 | nonstop | -0% |
-| 16 | Miami, FL (MIA) | **$418** | Dec 17–20 | Fri 05:00 | 1 | -17% |
-| 17 | Charleston, WV (CRW) | **$419** | Feb 11–14 | Fri 14:39 | nonstop | +5% |
-| 18 | Indianapolis, IN (IND) | **$420** | Jan 7–10 | Thu 18:20 | nonstop | -0% |
-| 19 | Denver, CO (DEN) | **$421** | Jan 21–24 | Thu 20:20 | nonstop | +3% |
-| 20 | Philadelphia, PA (PHL) | **$422** | Jan 14–17 | Fri 08:50 | nonstop | -0% |
+| 7 | Detroit, MI (DTW) | **$360** | Jan 21–24 | Thu 19:55 | nonstop | -1% |
+| 8 | Milwaukee, WI (MKE) | **$363** | Jan 21–24 | Thu 19:48 | nonstop | +8% |
+| 9 | Louisville, KY (SDF) | **$375** | Jan 28–31 | Fri 15:50 | nonstop | -0% |
+| 10 | Atlanta, GA (ATL) | **$377** | Jan 7–10 | Fri 06:50 | nonstop | +8% |
+| 11 | Omaha, NE (OMA) | **$380** | Feb 4–7 | Thu 19:53 | nonstop | -3% |
+| 12 | Washington Dulles, VA (IAD) | **$383** | Feb 11–14 | Thu 21:20 | 1 | +0% |
+| 13 | Boston, MA (BOS) | **$397** | Jan 14–17 | Thu 18:18 | nonstop | +7% |
+| 14 | Kansas City, MO (MCI) | **$400** | Jan 14–17 | Thu 19:55 | nonstop | -0% |
+| 15 | Des Moines, IA (DSM) | **$400** | Feb 4–7 | Thu 18:27 | nonstop | -0% |
+| 16 | Charleston, WV (CRW) | **$419** | Jan 7–10 | Fri 14:35 | nonstop | +4% |
+| 17 | Indianapolis, IN (IND) | **$420** | Jan 7–10 | Thu 18:20 | nonstop | -0% |
+| 18 | Denver, CO (DEN) | **$421** | Jan 21–24 | Thu 20:20 | nonstop | +3% |
+| 19 | Philadelphia, PA (PHL) | **$422** | Feb 11–14 | Fri 07:05 | nonstop | -0% |
+| 20 | Miami, FL (MIA) | **$435** | Dec 17–20 | Fri 11:00 | 1 | -13% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
 | # | Destination | Typical | All-time low | Swing |
 |---|---|---|---|---|
 | 1 | Minneapolis, MN (MSP) | $302 | $227 | ±19% |
-| 2 | St. Louis, MO (STL) | $302 | $227 | ±20% |
-| 3 | Cleveland, OH (CLE) | $304 | $227 | ±17% |
+| 2 | Cleveland, OH (CLE) | $302 | $227 | ±17% |
+| 3 | St. Louis, MO (STL) | $302 | $227 | ±20% |
 | 4 | Milwaukee, WI (MKE) | $335 | $295 | ±10% |
 | 5 | Atlanta, GA (ATL) | $349 | $270 | ±9% |
 | 6 | Fort Lauderdale, FL (FLL) | $356 | $304 | ±7% |
@@ -62,10 +59,10 @@ _Updated 2026-12-09 07:43 Chicago time · run 128 · 1400 searches this run_
 | 8 | Boston, MA (BOS) | $371 | $312 | ±9% |
 | 9 | Louisville, KY (SDF) | $376 | $316 | ±12% |
 | 10 | Washington Dulles, VA (IAD) | $383 | $283 | ±2% |
-| 11 | Omaha, NE (OMA) | $397 | $326 | ±11% |
-| 12 | Charleston, WV (CRW) | $399 | $379 | ±3% |
-| 13 | Kansas City, MO (MCI) | $402 | $326 | ±10% |
-| 14 | Des Moines, IA (DSM) | $402 | $326 | ±10% |
+| 11 | Omaha, NE (OMA) | $392 | $326 | ±11% |
+| 12 | Kansas City, MO (MCI) | $402 | $326 | ±10% |
+| 13 | Des Moines, IA (DSM) | $402 | $326 | ±10% |
+| 14 | Charleston, WV (CRW) | $404 | $379 | ±2% |
 | 15 | Denver, CO (DEN) | $407 | $272 | ±11% |
 
 ## 🎢 Biggest price swings (worth waiting for a dip)
@@ -75,13 +72,13 @@ _Updated 2026-12-09 07:43 Chicago time · run 128 · 1400 searches this run_
 | St. Louis, MO (STL) | $302 | $227 | ±20% |
 | San Diego, CA (SAN) | $437 | $335 | ±19% |
 | Minneapolis, MN (MSP) | $302 | $227 | ±19% |
-| Cleveland, OH (CLE) | $304 | $227 | ±17% |
-| Seattle, WA (SEA) | $465 | $357 | ±16% |
-| Los Angeles, CA (LAX) | $447 | $307 | ±16% |
+| Cleveland, OH (CLE) | $302 | $227 | ±17% |
+| Los Angeles, CA (LAX) | $450 | $307 | ±16% |
+| Seattle, WA (SEA) | $477 | $357 | ±16% |
 | Austin, TX (AUS) | $449 | $355 | ±14% |
 | Nashville, TN (BNA) | $407 | $326 | ±14% |
 | San Francisco, CA (SFO) | $528 | $410 | ±13% |
-| Manchester, NH (MHT) | $521 | $452 | ±13% |
+| Manchester, NH (MHT) | $520 | $452 | ±13% |
 
 ## 📅 Cheapest weekends overall
 
@@ -89,16 +86,16 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Jan 7–10 | -8% |
 | Jan 28–31 | -7% |
-| Jan 14–17 | -7% |
 | Jan 21–24 | -7% |
+| Jan 7–10 | -7% |
 | Feb 4–7 | -7% |
-| Feb 11–14 | +0% |
-| Dec 31–Jan 3 | +9% |
+| Jan 14–17 | -7% |
+| Feb 11–14 | +2% |
+| Dec 31–Jan 3 | +10% |
 | Dec 24–27 | +20% |
-| Dec 17–20 | +25% |
-| Dec 10–13 | +29% |
+| Dec 10–13 | +27% |
+| Dec 17–20 | +28% |
 
 ## 🚫 No United flights found
 

@@ -42819,3 +42819,1403 @@ run_id,checked_at_local,dest,city,state,tier,weekend,depart_date,depart_day,retu
 2026-12-16T13:43Z,2026-12-16 07:43,CRW,Charleston,WV,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,no flights found; received error
 2026-12-16T13:43Z,2026-12-16 07:43,CRW,Charleston,WV,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
 2026-12-16T13:43Z,2026-12-16 07:43,CRW,Charleston,WV,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DEN,Denver,CO,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAD,Washington Dulles,VA,top,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOS,Boston,MA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHX,Phoenix,AZ,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ATL,Atlanta,GA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,TPA,Tampa,FL,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PDX,Portland,OR,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RDU,Raleigh-Durham,NC,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CMH,Columbus,OH,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAT,San Antonio,TX,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OGG,Maui,HI,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAX,Jacksonville,FL,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BZN,Bozeman,MT,top,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-01-07,2027-01-08,Fri,2027-01-10,ok,529,,1,Fri 13:05→18:09,4,
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BOI,Boise,ID,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-01-28,2027-01-28,Thu,2027-01-31,ok,672,,1,Thu 21:47→14:33,4,
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-02-04,2027-02-04,Thu,2027-02-07,ok,672,,1,Thu 21:47→14:33,4,
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PWM,Portland,ME,state,2027-02-18,2027-02-19,Fri,2027-02-21,ok,469,,1,Fri 15:35→23:25,4,
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ABQ,Albuquerque,NM,state,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CHS,Charleston,SC,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MKE,Milwaukee,WI,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IAH,Houston,TX,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAX,Los Angeles,CA,top,2027-02-18,2027-02-19,Fri,2027-02-21,ok,457,457,0,Fri 07:00→09:43,5,
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LAS,Las Vegas,NV,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-02-18,2027-02-18,Thu,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SAN,San Diego,CA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-01-21,2027-01-22,Fri,2027-01-24,ok,367,367,0,Fri 07:11→08:49,4,
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSP,Minneapolis,MN,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FLL,Fort Lauderdale,FL,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SLC,Salt Lake City,UT,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLT,Charlotte,NC,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-02-18,2027-02-18,Thu,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,IND,Indianapolis,IN,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-02-18,2027-02-18,Thu,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SMF,Sacramento,CA,top,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ANC,Anchorage,AK,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BWI,Baltimore,MD,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,COS,Colorado Springs,CO,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DSM,Des Moines,IA,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAN,Jackson,MS,state,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-02-04,2027-02-05,Fri,2027-02-07,ok,459,459,0,Fri 08:40→11:03,4,
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,FAR,Fargo,ND,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RAP,Rapid City,SD,state,2027-02-18,2027-02-19,Fri,2027-02-21,ok,469,,1,Fri 13:01→17:13,4,
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-02-11,2027-02-11,Thu,2027-02-14,ok,776,,1,Thu 21:53→09:49,1,
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,JAC,Jackson Hole,WY,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,EWR,Newark / New York,NJ,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,LGA,New York LaGuardia,NY,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCO,Orlando,FL,top,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,AUS,Austin,TX,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2026-12-17,2026-12-17,Thu,2026-12-20,ok,609,609,0,Thu 19:45→22:28,2,
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-02-18,2027-02-18,Thu,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DTW,Detroit,MI,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MIA,Miami,FL,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MSY,New Orleans,LA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PIT,Pittsburgh,PA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,STL,St. Louis,MO,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SJC,San Jose,CA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,RSW,Fort Myers,FL,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BDL,Hartford,CT,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BHM,Birmingham,AL,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,ICT,Wichita,KS,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OMA,Omaha,NE,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,OKC,Oklahoma City,OK,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-02-18,2027-02-18,Thu,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BTV,Burlington,VT,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SFO,San Francisco,CA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2026-12-31,2027-01-01,Fri,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-01-28,2027-01-29,Fri,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DCA,Washington National,VA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SEA,Seattle,WA,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2026-12-24,2026-12-24,Thu,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,DFW,Dallas,TX,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PHL,Philadelphia,PA,top,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SNA,Orange County,CA,top,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-02-04,2027-02-05,Fri,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,BNA,Nashville,TN,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-01-07,2027-01-08,Fri,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CLE,Cleveland,OH,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-01-21,2027-01-21,Thu,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MCI,Kansas City,MO,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-02-18,2027-02-18,Thu,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,HNL,Honolulu,HI,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PBI,West Palm Beach,FL,top,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-01-21,2027-01-22,Fri,2027-01-24,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-02-18,2027-02-18,Thu,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,PSP,Palm Springs,CA,top,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2026-12-17,2026-12-18,Fri,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2026-12-31,2026-12-31,Thu,2027-01-03,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-01-14,2027-01-15,Fri,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-02-11,2027-02-11,Thu,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-02-18,2027-02-18,Thu,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,XNA,Northwest Arkansas,AR,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2026-12-24,2026-12-25,Fri,2026-12-27,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-01-14,2027-01-14,Thu,2027-01-17,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-01-28,2027-01-28,Thu,2027-01-31,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-02-04,2027-02-04,Thu,2027-02-07,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,SDF,Louisville,KY,state,2027-02-18,2027-02-19,Fri,2027-02-21,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,MHT,Manchester,NH,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2026-12-17,2026-12-17,Thu,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-01-07,2027-01-07,Thu,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-02-11,2027-02-12,Fri,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,PVD,Providence,RI,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2026-12-17,2026-12-17,Thu,2026-12-20,error,,,,,0,no flights found; received error
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2026-12-17,2026-12-18,Fri,2026-12-20,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2026-12-24,2026-12-24,Thu,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2026-12-24,2026-12-25,Fri,2026-12-27,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2026-12-31,2026-12-31,Thu,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2026-12-31,2027-01-01,Fri,2027-01-03,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-01-07,2027-01-07,Thu,2027-01-10,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-01-07,2027-01-08,Fri,2027-01-10,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-01-14,2027-01-14,Thu,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-01-14,2027-01-15,Fri,2027-01-17,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-01-21,2027-01-21,Thu,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-01-21,2027-01-22,Fri,2027-01-24,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-01-28,2027-01-28,Thu,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-01-28,2027-01-29,Fri,2027-01-31,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-02-04,2027-02-04,Thu,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-02-04,2027-02-05,Fri,2027-02-07,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-02-11,2027-02-11,Thu,2027-02-14,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-02-11,2027-02-12,Fri,2027-02-14,error,,,,,0,'NoneType' object has no attribute 'text'
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-02-18,2027-02-18,Thu,2027-02-21,none,,,,,0,no matching United flights
+2026-12-17T00:43Z,2026-12-16 18:43,CRW,Charleston,WV,state,2027-02-18,2027-02-19,Fri,2027-02-21,none,,,,,0,no matching United flights

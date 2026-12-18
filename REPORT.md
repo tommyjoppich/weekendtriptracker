@@ -1,11 +1,11 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-17 07:43 Chicago time · run 144 · 1400 searches this run_
+_Updated 2026-12-17 18:43 Chicago time · run 145 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (136 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (126 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 🔥 Deals right now
 

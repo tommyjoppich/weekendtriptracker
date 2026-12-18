@@ -1,42 +1,20 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-17 18:43 Chicago time · run 145 · 1400 searches this run_
+_Updated 2026-12-18 07:43 Chicago time · run 146 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (126 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
-
-## 🔥 Deals right now
-
-| Destination | Weekend | Price | Typical | Off | Flight |
-|---|---|---|---|---|---|
-| Wichita, KS (ICT) | Jan 28–31 | **$337** | $469 | 28% | Thu 21:20→23:30 nonstop |
+> ⚠️ Google blocked most of the latest check (101 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Wichita, KS (ICT) | **$337** | Jan 28–31 | Thu 21:20 | nonstop | -19% |
-| 2 | Detroit, MI (DTW) | **$362** | Feb 4–7 | Thu 19:55 | nonstop | +0% |
-| 3 | Minneapolis, MN (MSP) | **$367** | Jan 21–24 | Fri 07:11 | nonstop | +22% |
-| 4 | Omaha, NE (OMA) | **$382** | Jan 7–10 | Thu 19:50 | nonstop | -2% |
-| 5 | Washington Dulles, VA (IAD) | **$383** | Jan 14–17 | Thu 21:30 | 1 | +0% |
-| 6 | Fort Lauderdale, FL (FLL) | **$399** | Feb 4–7 | Thu 18:10 | nonstop | +12% |
-| 7 | Atlanta, GA (ATL) | **$418** | Feb 11–14 | Thu 18:25 | nonstop | +18% |
-| 8 | Raleigh-Durham, NC (RDU) | **$427** | Feb 18–21 | Fri 07:20 | nonstop | -2% |
-| 9 | Boston, MA (BOS) | **$431** | Dec 24–27 | Fri 14:09 | nonstop | +16% |
-| 10 | Dallas, TX (DFW) | **$437** | Feb 4–7 | Fri 12:55 | nonstop | +0% |
-| 11 | Denver, CO (DEN) | **$438** | Feb 4–7 | Fri 13:05 | nonstop | +5% |
-| 12 | Nashville, TN (BNA) | **$442** | Jan 28–31 | Thu 18:20 | nonstop | +4% |
-| 13 | Newark / New York, NJ (EWR) | **$447** | Feb 11–14 | Fri 07:10 | nonstop | +2% |
-| 14 | New York LaGuardia, NY (LGA) | **$447** | Feb 18–21 | Thu 18:00 | nonstop | +2% |
-| 15 | Birmingham, AL (BHM) | **$452** | Jan 21–24 | Fri 10:25 | nonstop | -1% |
-| 16 | Los Angeles, CA (LAX) | **$457** | Jan 28–31 | Thu 18:18 | nonstop | +0% |
-| 17 | Fargo, ND (FAR) | **$459** | Jan 21–24 | Thu 19:45 | nonstop | +2% |
-| 18 | Portland, ME (PWM) | **$469** | Feb 18–21 | Fri 15:35 | 1 | +0% |
-| 19 | Rapid City, SD (RAP) | **$469** | Jan 7–10 | Fri 10:47 | 1 | +4% |
-| 20 | Houston, TX (IAH) | **$477** | Jan 14–17 | Thu 19:50 | nonstop | +1% |
+| 1 | Charleston, WV (CRW) | **$419** | Jan 28–31 | Thu 18:02 | nonstop | +2% |
+| 2 | Portland, ME (PWM) | **$479** | Jan 7–10 | Fri 07:05 | 1 | +2% |
+| 3 | Providence, RI (PVD) | **$589** | Feb 25–28 | Thu 18:05 | 1 | +15% |
+| 4 | Burlington, VT (BTV) | **$612** | Jan 28–31 | Thu 20:10 | 1 | +36% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -79,16 +57,12 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Feb 18–21 | -8% |
-| Feb 4–7 | -7% |
-| Jan 14–17 | -5% |
-| Jan 7–10 | -5% |
-| Jan 21–24 | -4% |
-| Jan 28–31 | -3% |
-| Feb 11–14 | -0% |
-| Dec 24–27 | +11% |
+| Jan 7–10 | -10% |
+| Feb 25–28 | +3% |
+| Jan 28–31 | +6% |
+| Dec 24–27 | +16% |
 | Dec 31–Jan 3 | +24% |
-| Dec 17–20 | +35% |
+| Jan 14–17 | +35% |
 
 ## 🚫 No United flights found
 

@@ -1,20 +1,26 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-18 07:43 Chicago time · run 146 · 1400 searches this run_
+_Updated 2026-12-18 18:43 Chicago time · run 147 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (101 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (81 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Charleston, WV (CRW) | **$419** | Jan 28–31 | Thu 18:02 | nonstop | +2% |
-| 2 | Portland, ME (PWM) | **$479** | Jan 7–10 | Fri 07:05 | 1 | +2% |
-| 3 | Providence, RI (PVD) | **$589** | Feb 25–28 | Thu 18:05 | 1 | +15% |
-| 4 | Burlington, VT (BTV) | **$612** | Jan 28–31 | Thu 20:10 | 1 | +36% |
+| 1 | Atlanta, GA (ATL) | **$388** | Jan 14–17 | Fri 06:50 | nonstop | +8% |
+| 2 | Charleston, WV (CRW) | **$419** | Jan 28–31 | Thu 18:02 | nonstop | +2% |
+| 3 | Philadelphia, PA (PHL) | **$423** | Jan 28–31 | Fri 08:50 | nonstop | +0% |
+| 4 | Dallas, TX (DFW) | **$437** | Feb 11–14 | Fri 07:00 | nonstop | +0% |
+| 5 | Portland, ME (PWM) | **$479** | Jan 7–10 | Fri 07:05 | 1 | +2% |
+| 6 | Phoenix, AZ (PHX) | **$493** | Jan 28–31 | Fri 07:00 | nonstop | +4% |
+| 7 | Colorado Springs, CO (COS) | **$536** | Feb 4–7 | Fri 14:24 | 1 | +15% |
+| 8 | Providence, RI (PVD) | **$589** | Feb 25–28 | Thu 18:05 | 1 | +15% |
+| 9 | Detroit, MI (DTW) | **$609** | Dec 31–Jan 3 | Thu 19:45 | nonstop | +68% |
+| 10 | Burlington, VT (BTV) | **$612** | Jan 28–31 | Thu 20:10 | 1 | +36% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -24,8 +30,8 @@ _Updated 2026-12-18 07:43 Chicago time · run 146 · 1400 searches this run_
 | 2 | Cleveland, OH (CLE) | $302 | $227 | ±17% |
 | 3 | St. Louis, MO (STL) | $302 | $227 | ±20% |
 | 4 | Milwaukee, WI (MKE) | $339 | $295 | ±9% |
-| 5 | Atlanta, GA (ATL) | $354 | $270 | ±9% |
-| 6 | Fort Lauderdale, FL (FLL) | $356 | $304 | ±8% |
+| 5 | Fort Lauderdale, FL (FLL) | $356 | $304 | ±8% |
+| 6 | Atlanta, GA (ATL) | $359 | $270 | ±9% |
 | 7 | Detroit, MI (DTW) | $362 | $316 | ±12% |
 | 8 | Boston, MA (BOS) | $371 | $312 | ±9% |
 | 9 | Louisville, KY (SDF) | $375 | $316 | ±12% |
@@ -57,12 +63,15 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
+| Feb 18–21 | -11% |
 | Jan 7–10 | -10% |
-| Feb 25–28 | +3% |
-| Jan 28–31 | +6% |
+| Jan 14–17 | -4% |
+| Jan 28–31 | -4% |
+| Feb 4–7 | -3% |
+| Feb 11–14 | -1% |
+| Feb 25–28 | +1% |
 | Dec 24–27 | +16% |
-| Dec 31–Jan 3 | +24% |
-| Jan 14–17 | +35% |
+| Dec 31–Jan 3 | +35% |
 
 ## 🚫 No United flights found
 

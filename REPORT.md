@@ -1,11 +1,11 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-18 18:43 Chicago time · run 147 · 1400 searches this run_
+_Updated 2026-12-19 07:43 Chicago time · run 148 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (81 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (31 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
@@ -20,7 +20,6 @@ _Updated 2026-12-18 18:43 Chicago time · run 147 · 1400 searches this run_
 | 7 | Colorado Springs, CO (COS) | **$536** | Feb 4–7 | Fri 14:24 | 1 | +15% |
 | 8 | Providence, RI (PVD) | **$589** | Feb 25–28 | Thu 18:05 | 1 | +15% |
 | 9 | Detroit, MI (DTW) | **$609** | Dec 31–Jan 3 | Thu 19:45 | nonstop | +68% |
-| 10 | Burlington, VT (BTV) | **$612** | Jan 28–31 | Thu 20:10 | 1 | +36% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -65,13 +64,13 @@ _Each fare compared with that city's typical price, then averaged across all cit
 |---|---|
 | Feb 18–21 | -11% |
 | Jan 7–10 | -10% |
-| Jan 14–17 | -4% |
-| Jan 28–31 | -4% |
+| Jan 14–17 | -6% |
+| Jan 28–31 | -5% |
 | Feb 4–7 | -3% |
 | Feb 11–14 | -1% |
 | Feb 25–28 | +1% |
 | Dec 24–27 | +16% |
-| Dec 31–Jan 3 | +35% |
+| Dec 31–Jan 3 | +46% |
 
 ## 🚫 No United flights found
 

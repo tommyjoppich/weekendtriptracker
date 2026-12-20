@@ -1,11 +1,11 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-19 18:43 Chicago time · run 149 · 1400 searches this run_
+_Updated 2026-12-20 07:43 Chicago time · run 150 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (97 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (17 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 🔥 Deals right now
 
@@ -17,21 +17,12 @@ _Updated 2026-12-19 18:43 Chicago time · run 149 · 1400 searches this run_
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Atlanta, GA (ATL) | **$388** | Jan 14–17 | Fri 06:50 | nonstop | +8% |
-| 2 | Charleston, WV (CRW) | **$419** | Jan 28–31 | Thu 18:02 | nonstop | +2% |
-| 3 | Philadelphia, PA (PHL) | **$423** | Jan 28–31 | Fri 08:50 | nonstop | +0% |
-| 4 | Seattle, WA (SEA) | **$427** | Jan 28–31 | Thu 18:05 | 1 | -11% |
-| 5 | Dallas, TX (DFW) | **$437** | Feb 11–14 | Fri 07:00 | nonstop | +0% |
-| 6 | New York LaGuardia, NY (LGA) | **$447** | Jan 28–31 | Thu 18:00 | nonstop | +2% |
-| 7 | Washington National, VA (DCA) | **$477** | Jan 28–31 | Thu 18:00 | nonstop | +0% |
-| 8 | Oklahoma City, OK (OKC) | **$477** | Jan 14–17 | Thu 20:10 | nonstop | +0% |
-| 9 | Portland, ME (PWM) | **$479** | Jan 7–10 | Fri 07:05 | 1 | +2% |
-| 10 | Phoenix, AZ (PHX) | **$493** | Jan 28–31 | Fri 07:00 | nonstop | +4% |
-| 11 | Las Vegas, NV (LAS) | **$514** | Jan 21–24 | Thu 18:18 | 1 | +7% |
-| 12 | Colorado Springs, CO (COS) | **$536** | Feb 4–7 | Fri 14:24 | 1 | +15% |
-| 13 | San Francisco, CA (SFO) | **$558** | Feb 18–21 | Fri 06:05 | nonstop | +4% |
-| 14 | Providence, RI (PVD) | **$589** | Feb 25–28 | Thu 18:05 | 1 | +15% |
-| 15 | Detroit, MI (DTW) | **$609** | Dec 31–Jan 3 | Thu 19:45 | nonstop | +68% |
+| 1 | Seattle, WA (SEA) | **$427** | Jan 28–31 | Thu 18:05 | 1 | -11% |
+| 2 | New York LaGuardia, NY (LGA) | **$447** | Jan 28–31 | Thu 18:00 | nonstop | +2% |
+| 3 | Washington National, VA (DCA) | **$477** | Jan 28–31 | Thu 18:00 | nonstop | +0% |
+| 4 | Oklahoma City, OK (OKC) | **$477** | Jan 14–17 | Thu 20:10 | nonstop | +0% |
+| 5 | Las Vegas, NV (LAS) | **$514** | Jan 21–24 | Thu 18:18 | 1 | +7% |
+| 6 | San Francisco, CA (SFO) | **$558** | Feb 18–21 | Fri 06:05 | nonstop | +4% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -74,16 +65,11 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Jan 7–10 | -10% |
 | Jan 14–17 | -8% |
-| Jan 28–31 | -5% |
-| Feb 4–7 | -3% |
+| Jan 28–31 | -6% |
 | Jan 21–24 | -1% |
-| Feb 11–14 | -1% |
-| Feb 18–21 | +0% |
-| Feb 25–28 | +1% |
-| Dec 24–27 | +16% |
-| Dec 31–Jan 3 | +39% |
+| Feb 18–21 | +3% |
+| Dec 31–Jan 3 | +32% |
 
 ## 🚫 No United flights found
 

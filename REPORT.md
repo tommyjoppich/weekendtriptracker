@@ -1,29 +1,17 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-20 18:43 Chicago time · run 151 · 1400 searches this run_
+_Updated 2026-12-21 07:43 Chicago time · run 152 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (37 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
-
-## 🔥 Deals right now
-
-| Destination | Weekend | Price | Typical | Off | Flight |
-|---|---|---|---|---|---|
-| Seattle, WA (SEA) | Jan 28–31 | **$427** | $552 | 23% | Thu 18:05→00:56 1 stop |
+> ⚠️ Google blocked most of the latest check (23 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Seattle, WA (SEA) | **$427** | Jan 28–31 | Thu 18:05 | 1 | -11% |
-| 2 | New York LaGuardia, NY (LGA) | **$447** | Jan 28–31 | Thu 18:00 | nonstop | +2% |
-| 3 | Washington National, VA (DCA) | **$477** | Jan 28–31 | Thu 18:00 | nonstop | +0% |
-| 4 | Oklahoma City, OK (OKC) | **$477** | Jan 14–17 | Thu 20:10 | nonstop | +0% |
-| 5 | Las Vegas, NV (LAS) | **$514** | Jan 21–24 | Thu 18:18 | 1 | +7% |
-| 6 | San Francisco, CA (SFO) | **$558** | Feb 18–21 | Fri 06:05 | nonstop | +4% |
-| 7 | Fort Lauderdale, FL (FLL) | **$647** | Feb 11–14 | Thu 21:28 | 1 | +82% |
+| 1 | Fort Lauderdale, FL (FLL) | **$647** | Feb 11–14 | Thu 21:28 | 1 | +82% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -66,11 +54,6 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Jan 14–17 | -8% |
-| Jan 28–31 | -6% |
-| Jan 21–24 | -1% |
-| Feb 18–21 | +3% |
-| Dec 31–Jan 3 | +32% |
 | Feb 11–14 | +43% |
 
 ## 🚫 No United flights found

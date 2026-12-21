@@ -1,11 +1,11 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-20 07:43 Chicago time · run 150 · 1400 searches this run_
+_Updated 2026-12-20 18:43 Chicago time · run 151 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (17 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (37 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 🔥 Deals right now
 
@@ -23,6 +23,7 @@ _Updated 2026-12-20 07:43 Chicago time · run 150 · 1400 searches this run_
 | 4 | Oklahoma City, OK (OKC) | **$477** | Jan 14–17 | Thu 20:10 | nonstop | +0% |
 | 5 | Las Vegas, NV (LAS) | **$514** | Jan 21–24 | Thu 18:18 | 1 | +7% |
 | 6 | San Francisco, CA (SFO) | **$558** | Feb 18–21 | Fri 06:05 | nonstop | +4% |
+| 7 | Fort Lauderdale, FL (FLL) | **$647** | Feb 11–14 | Thu 21:28 | 1 | +82% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -70,6 +71,7 @@ _Each fare compared with that city's typical price, then averaged across all cit
 | Jan 21–24 | -1% |
 | Feb 18–21 | +3% |
 | Dec 31–Jan 3 | +32% |
+| Feb 11–14 | +43% |
 
 ## 🚫 No United flights found
 

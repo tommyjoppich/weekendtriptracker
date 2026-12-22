@@ -1,20 +1,30 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-21 18:43 Chicago time · run 153 · 1400 searches this run_
+_Updated 2026-12-22 07:43 Chicago time · run 154 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (62 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (87 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
 | 1 | Cleveland, OH (CLE) | **$352** | Jan 28–31 | Thu 18:10 | nonstop | +17% |
-| 2 | Philadelphia, PA (PHL) | **$423** | Feb 4–7 | Fri 08:50 | nonstop | +0% |
-| 3 | Fort Lauderdale, FL (FLL) | **$647** | Feb 11–14 | Thu 21:28 | 1 | +82% |
-| 4 | Austin, TX (AUS) | **$888** | Dec 31–Jan 3 | Thu 20:12 | 1 | +96% |
+| 2 | Atlanta, GA (ATL) | **$377** | Feb 4–7 | Fri 06:50 | nonstop | +5% |
+| 3 | Kansas City, MO (MCI) | **$402** | Feb 18–21 | Thu 19:55 | nonstop | +0% |
+| 4 | Philadelphia, PA (PHL) | **$423** | Feb 4–7 | Fri 08:50 | nonstop | +0% |
+| 5 | Indianapolis, IN (IND) | **$444** | Jan 14–17 | Thu 18:20 | nonstop | +5% |
+| 6 | Dallas, TX (DFW) | **$472** | Jan 14–17 | Fri 07:00 | nonstop | +8% |
+| 7 | Houston, TX (IAH) | **$492** | Feb 4–7 | Fri 05:30 | nonstop | +4% |
+| 8 | Fargo, ND (FAR) | **$499** | Jan 7–10 | Fri 08:40 | nonstop | +11% |
+| 9 | Las Vegas, NV (LAS) | **$522** | Jan 14–17 | Thu 20:20 | nonstop | +9% |
+| 10 | San Francisco, CA (SFO) | **$546** | Jan 28–31 | Thu 18:05 | nonstop | +1% |
+| 11 | San Antonio, TX (SAT) | **$574** | Jan 14–17 | Thu 19:59 | nonstop | +0% |
+| 12 | Washington Dulles, VA (IAD) | **$593** | Jan 28–31 | Fri 13:00 | 1 | +55% |
+| 13 | Austin, TX (AUS) | **$888** | Dec 31–Jan 3 | Thu 20:12 | 1 | +96% |
+| 14 | Honolulu, HI (HNL) | **$925** | Jan 28–31 | Thu 18:05 | 1 | +1% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -57,9 +67,12 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Feb 4–7 | -7% |
-| Jan 28–31 | -7% |
-| Feb 11–14 | +43% |
+| Feb 4–7 | -4% |
+| Feb 18–21 | -4% |
+| Jan 28–31 | -2% |
+| Jan 14–17 | -1% |
+| Jan 7–10 | +6% |
+| Dec 24–27 | +26% |
 | Dec 31–Jan 3 | +81% |
 
 ## 🚫 No United flights found

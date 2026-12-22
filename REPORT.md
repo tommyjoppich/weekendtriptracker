@@ -1,17 +1,20 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-21 07:43 Chicago time · run 152 · 1400 searches this run_
+_Updated 2026-12-21 18:43 Chicago time · run 153 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (23 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (62 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Fort Lauderdale, FL (FLL) | **$647** | Feb 11–14 | Thu 21:28 | 1 | +82% |
+| 1 | Cleveland, OH (CLE) | **$352** | Jan 28–31 | Thu 18:10 | nonstop | +17% |
+| 2 | Philadelphia, PA (PHL) | **$423** | Feb 4–7 | Fri 08:50 | nonstop | +0% |
+| 3 | Fort Lauderdale, FL (FLL) | **$647** | Feb 11–14 | Thu 21:28 | 1 | +82% |
+| 4 | Austin, TX (AUS) | **$888** | Dec 31–Jan 3 | Thu 20:12 | 1 | +96% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -54,7 +57,10 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
+| Feb 4–7 | -7% |
+| Jan 28–31 | -7% |
 | Feb 11–14 | +43% |
+| Dec 31–Jan 3 | +81% |
 
 ## 🚫 No United flights found
 

@@ -1,30 +1,42 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-22 07:43 Chicago time · run 154 · 1400 searches this run_
+_Updated 2026-12-22 18:43 Chicago time · run 155 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (87 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (96 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+
+## 🔥 Deals right now
+
+| Destination | Weekend | Price | Typical | Off | Flight |
+|---|---|---|---|---|---|
+| Los Angeles, CA (LAX) | Jan 28–31 | **$317** | $519 | 39% | Fri 07:00→09:44 nonstop (+2 more weekends) |
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Cleveland, OH (CLE) | **$352** | Jan 28–31 | Thu 18:10 | nonstop | +17% |
-| 2 | Atlanta, GA (ATL) | **$377** | Feb 4–7 | Fri 06:50 | nonstop | +5% |
-| 3 | Kansas City, MO (MCI) | **$402** | Feb 18–21 | Thu 19:55 | nonstop | +0% |
-| 4 | Philadelphia, PA (PHL) | **$423** | Feb 4–7 | Fri 08:50 | nonstop | +0% |
-| 5 | Indianapolis, IN (IND) | **$444** | Jan 14–17 | Thu 18:20 | nonstop | +5% |
-| 6 | Dallas, TX (DFW) | **$472** | Jan 14–17 | Fri 07:00 | nonstop | +8% |
-| 7 | Houston, TX (IAH) | **$492** | Feb 4–7 | Fri 05:30 | nonstop | +4% |
-| 8 | Fargo, ND (FAR) | **$499** | Jan 7–10 | Fri 08:40 | nonstop | +11% |
-| 9 | Las Vegas, NV (LAS) | **$522** | Jan 14–17 | Thu 20:20 | nonstop | +9% |
-| 10 | San Francisco, CA (SFO) | **$546** | Jan 28–31 | Thu 18:05 | nonstop | +1% |
-| 11 | San Antonio, TX (SAT) | **$574** | Jan 14–17 | Thu 19:59 | nonstop | +0% |
-| 12 | Washington Dulles, VA (IAD) | **$593** | Jan 28–31 | Fri 13:00 | 1 | +55% |
-| 13 | Austin, TX (AUS) | **$888** | Dec 31–Jan 3 | Thu 20:12 | 1 | +96% |
-| 14 | Honolulu, HI (HNL) | **$925** | Jan 28–31 | Thu 18:05 | 1 | +1% |
+| 1 | Los Angeles, CA (LAX) | **$317** | Jan 28–31 | Fri 07:00 | nonstop | -31% |
+| 2 | Cleveland, OH (CLE) | **$352** | Jan 28–31 | Thu 18:10 | nonstop | +17% |
+| 3 | Boston, MA (BOS) | **$367** | Feb 11–14 | Fri 07:00 | nonstop | -1% |
+| 4 | Atlanta, GA (ATL) | **$377** | Feb 4–7 | Fri 06:50 | nonstop | +5% |
+| 5 | Washington Dulles, VA (IAD) | **$383** | Feb 11–14 | Thu 21:20 | 1 | +0% |
+| 6 | Omaha, NE (OMA) | **$397** | Feb 4–7 | Fri 08:40 | nonstop | +2% |
+| 7 | Kansas City, MO (MCI) | **$402** | Feb 18–21 | Thu 19:55 | nonstop | +0% |
+| 8 | Charleston, WV (CRW) | **$419** | Jan 14–17 | Thu 18:02 | nonstop | +2% |
+| 9 | Philadelphia, PA (PHL) | **$423** | Feb 4–7 | Fri 08:50 | nonstop | +0% |
+| 10 | Indianapolis, IN (IND) | **$444** | Jan 28–31 | Thu 18:20 | nonstop | +5% |
+| 11 | New York LaGuardia, NY (LGA) | **$447** | Feb 11–14 | Fri 06:00 | nonstop | +2% |
+| 12 | Fargo, ND (FAR) | **$459** | Feb 4–7 | Thu 19:45 | nonstop | +2% |
+| 13 | Rapid City, SD (RAP) | **$459** | Feb 18–21 | Thu 20:15 | nonstop | +2% |
+| 14 | Dallas, TX (DFW) | **$472** | Jan 14–17 | Fri 07:00 | nonstop | +8% |
+| 15 | Houston, TX (IAH) | **$477** | Jan 21–24 | Thu 19:50 | nonstop | +1% |
+| 16 | Washington National, VA (DCA) | **$477** | Jan 28–31 | Thu 18:00 | nonstop | +0% |
+| 17 | Orlando, FL (MCO) | **$497** | Jan 14–17 | Fri 16:33 | nonstop | +0% |
+| 18 | Charleston, SC (CHS) | **$517** | Feb 18–21 | Thu 18:25 | nonstop | +10% |
+| 19 | Las Vegas, NV (LAS) | **$522** | Jan 14–17 | Thu 20:20 | nonstop | +9% |
+| 20 | San Francisco, CA (SFO) | **$546** | Jan 28–31 | Thu 18:05 | nonstop | +1% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -56,7 +68,7 @@ _Updated 2026-12-22 07:43 Chicago time · run 154 · 1400 searches this run_
 | Wichita, KS (ICT) | $417 | $335 | ±19% |
 | Cleveland, OH (CLE) | $302 | $227 | ±17% |
 | Seattle, WA (SEA) | $479 | $357 | ±15% |
-| Los Angeles, CA (LAX) | $457 | $307 | ±14% |
+| Los Angeles, CA (LAX) | $457 | $307 | ±15% |
 | Austin, TX (AUS) | $454 | $355 | ±14% |
 | Manchester, NH (MHT) | $512 | $452 | ±13% |
 | Nashville, TN (BNA) | $423 | $326 | ±13% |
@@ -67,13 +79,16 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
+| Feb 18–21 | -9% |
+| Feb 11–14 | -6% |
+| Jan 28–31 | -5% |
 | Feb 4–7 | -4% |
-| Feb 18–21 | -4% |
-| Jan 28–31 | -2% |
-| Jan 14–17 | -1% |
-| Jan 7–10 | +6% |
-| Dec 24–27 | +26% |
-| Dec 31–Jan 3 | +81% |
+| Jan 7–10 | -3% |
+| Feb 25–28 | -3% |
+| Jan 14–17 | -2% |
+| Jan 21–24 | -1% |
+| Dec 31–Jan 3 | +25% |
+| Dec 24–27 | +28% |
 
 ## 🚫 No United flights found
 

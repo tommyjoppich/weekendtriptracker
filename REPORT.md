@@ -1,42 +1,20 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-23 18:43 Chicago time · run 157 · 1400 searches this run_
+_Updated 2026-12-24 07:43 Chicago time · run 158 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (45 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
-
-## 🔥 Deals right now
-
-| Destination | Weekend | Price | Typical | Off | Flight |
-|---|---|---|---|---|---|
-| Los Angeles, CA (LAX) | Feb 18–21 | **$317** | $519 | 39% | Fri 14:45→17:30 nonstop (+2 more weekends) |
+> ⚠️ Google blocked most of the latest check (31 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Los Angeles, CA (LAX) | **$317** | Feb 18–21 | Fri 14:45 | nonstop | -31% |
-| 2 | Boston, MA (BOS) | **$367** | Feb 11–14 | Fri 07:00 | nonstop | -1% |
-| 3 | Atlanta, GA (ATL) | **$377** | Feb 4–7 | Fri 06:50 | nonstop | +5% |
-| 4 | Washington Dulles, VA (IAD) | **$383** | Feb 11–14 | Thu 21:20 | 1 | +0% |
-| 5 | Omaha, NE (OMA) | **$397** | Feb 4–7 | Fri 08:40 | nonstop | +2% |
-| 6 | Kansas City, MO (MCI) | **$402** | Feb 18–21 | Thu 19:55 | nonstop | +0% |
-| 7 | Charleston, WV (CRW) | **$419** | Jan 14–17 | Thu 18:02 | nonstop | +2% |
-| 8 | Indianapolis, IN (IND) | **$444** | Jan 14–17 | Thu 18:20 | nonstop | +5% |
-| 9 | New York LaGuardia, NY (LGA) | **$447** | Jan 21–24 | Fri 05:55 | nonstop | +2% |
-| 10 | Fargo, ND (FAR) | **$459** | Feb 25–28 | Thu 19:47 | nonstop | +2% |
-| 11 | Rapid City, SD (RAP) | **$459** | Feb 18–21 | Thu 20:15 | nonstop | +2% |
-| 12 | Dallas, TX (DFW) | **$472** | Jan 14–17 | Fri 07:00 | nonstop | +8% |
-| 13 | Houston, TX (IAH) | **$477** | Jan 21–24 | Thu 19:50 | nonstop | +1% |
-| 14 | Washington National, VA (DCA) | **$477** | Jan 28–31 | Thu 18:00 | nonstop | +0% |
-| 15 | Orlando, FL (MCO) | **$497** | Jan 14–17 | Fri 16:33 | nonstop | +0% |
-| 16 | Charleston, SC (CHS) | **$517** | Feb 18–21 | Thu 18:25 | nonstop | +10% |
-| 17 | Las Vegas, NV (LAS) | **$522** | Jan 14–17 | Thu 20:20 | nonstop | +9% |
-| 18 | San Francisco, CA (SFO) | **$546** | Jan 28–31 | Thu 18:05 | nonstop | +1% |
-| 19 | San Antonio, TX (SAT) | **$574** | Jan 14–17 | Thu 19:59 | nonstop | +0% |
-| 20 | Detroit, MI (DTW) | **$609** | Dec 24–27 | Fri 14:54 | nonstop | +68% |
+| 1 | Omaha, NE (OMA) | **$397** | Feb 25–28 | Fri 08:45 | nonstop | +2% |
+| 2 | Seattle, WA (SEA) | **$537** | Jan 14–17 | Fri 09:00 | nonstop | +12% |
+| 3 | Fargo, ND (FAR) | **$593** | Dec 24–27 | Thu 21:30 | nonstop | +32% |
+| 4 | Palm Springs, CA (PSP) | **$659** | Jan 21–24 | Thu 20:20 | 1 | +27% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -79,15 +57,9 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Feb 18–21 | -9% |
-| Feb 11–14 | -6% |
-| Feb 25–28 | -6% |
-| Jan 28–31 | -4% |
-| Feb 4–7 | -3% |
-| Jan 7–10 | -3% |
-| Jan 14–17 | -2% |
-| Jan 21–24 | +0% |
-| Dec 31–Jan 3 | +25% |
+| Feb 25–28 | -9% |
+| Jan 14–17 | -3% |
+| Jan 21–24 | +6% |
 | Dec 24–27 | +26% |
 
 ## 🚫 No United flights found

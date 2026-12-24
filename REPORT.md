@@ -1,11 +1,11 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-23 07:43 Chicago time · run 156 · 1400 searches this run_
+_Updated 2026-12-23 18:43 Chicago time · run 157 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (30 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (45 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 🔥 Deals right now
 
@@ -24,13 +24,13 @@ _Updated 2026-12-23 07:43 Chicago time · run 156 · 1400 searches this run_
 | 5 | Omaha, NE (OMA) | **$397** | Feb 4–7 | Fri 08:40 | nonstop | +2% |
 | 6 | Kansas City, MO (MCI) | **$402** | Feb 18–21 | Thu 19:55 | nonstop | +0% |
 | 7 | Charleston, WV (CRW) | **$419** | Jan 14–17 | Thu 18:02 | nonstop | +2% |
-| 8 | Indianapolis, IN (IND) | **$444** | Jan 28–31 | Thu 18:20 | nonstop | +5% |
+| 8 | Indianapolis, IN (IND) | **$444** | Jan 14–17 | Thu 18:20 | nonstop | +5% |
 | 9 | New York LaGuardia, NY (LGA) | **$447** | Jan 21–24 | Fri 05:55 | nonstop | +2% |
-| 10 | Fargo, ND (FAR) | **$459** | Jan 14–17 | Thu 19:45 | nonstop | +2% |
+| 10 | Fargo, ND (FAR) | **$459** | Feb 25–28 | Thu 19:47 | nonstop | +2% |
 | 11 | Rapid City, SD (RAP) | **$459** | Feb 18–21 | Thu 20:15 | nonstop | +2% |
 | 12 | Dallas, TX (DFW) | **$472** | Jan 14–17 | Fri 07:00 | nonstop | +8% |
 | 13 | Houston, TX (IAH) | **$477** | Jan 21–24 | Thu 19:50 | nonstop | +1% |
-| 14 | Washington National, VA (DCA) | **$477** | Feb 18–21 | Thu 18:00 | nonstop | +0% |
+| 14 | Washington National, VA (DCA) | **$477** | Jan 28–31 | Thu 18:00 | nonstop | +0% |
 | 15 | Orlando, FL (MCO) | **$497** | Jan 14–17 | Fri 16:33 | nonstop | +0% |
 | 16 | Charleston, SC (CHS) | **$517** | Feb 18–21 | Thu 18:25 | nonstop | +10% |
 | 17 | Las Vegas, NV (LAS) | **$522** | Jan 14–17 | Thu 20:20 | nonstop | +9% |
@@ -86,7 +86,7 @@ _Each fare compared with that city's typical price, then averaged across all cit
 | Feb 4–7 | -3% |
 | Jan 7–10 | -3% |
 | Jan 14–17 | -2% |
-| Jan 21–24 | -1% |
+| Jan 21–24 | +0% |
 | Dec 31–Jan 3 | +25% |
 | Dec 24–27 | +26% |
 

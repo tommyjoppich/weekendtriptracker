@@ -1,22 +1,19 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-24 18:43 Chicago time · run 159 · 1400 searches this run_
+_Updated 2026-12-25 07:43 Chicago time · run 160 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (41 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (30 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
 | 1 | Cleveland, OH (CLE) | **$352** | Jan 28–31 | Thu 18:10 | nonstop | +17% |
-| 2 | Omaha, NE (OMA) | **$397** | Feb 25–28 | Fri 08:45 | nonstop | +2% |
-| 3 | Columbus, OH (CMH) | **$457** | Feb 11–14 | Fri 07:15 | nonstop | +3% |
-| 4 | Seattle, WA (SEA) | **$537** | Jan 14–17 | Fri 09:00 | nonstop | +12% |
-| 5 | Fargo, ND (FAR) | **$593** | Dec 24–27 | Thu 21:30 | nonstop | +32% |
-| 6 | Palm Springs, CA (PSP) | **$659** | Jan 21–24 | Thu 20:20 | 1 | +27% |
+| 2 | Columbus, OH (CMH) | **$457** | Feb 11–14 | Fri 07:15 | nonstop | +3% |
+| 3 | Seattle, WA (SEA) | **$537** | Jan 14–17 | Fri 09:00 | nonstop | +12% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -59,12 +56,9 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Feb 25–28 | -9% |
 | Jan 28–31 | -7% |
 | Feb 11–14 | -3% |
 | Jan 14–17 | -3% |
-| Jan 21–24 | +6% |
-| Dec 24–27 | +26% |
 
 ## 🚫 No United flights found
 

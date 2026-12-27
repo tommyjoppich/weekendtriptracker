@@ -1,18 +1,31 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-26 07:43 Chicago time · run 162 · 1400 searches this run_
+_Updated 2026-12-26 18:43 Chicago time · run 163 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (20 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (84 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Jacksonville, FL (JAX) | **$552** | Jan 14–17 | Fri 11:10 | nonstop | +1% |
-| 2 | Austin, TX (AUS) | **$902** | Dec 31–Jan 3 | Thu 20:12 | 1 | +99% |
+| 1 | Washington Dulles, VA (IAD) | **$383** | Mar 4–7 | Thu 21:21 | 1 | +0% |
+| 2 | Des Moines, IA (DSM) | **$417** | Feb 4–7 | Fri 08:55 | nonstop | +4% |
+| 3 | Newark / New York, NJ (EWR) | **$447** | Mar 4–7 | Fri 07:00 | nonstop | +2% |
+| 4 | Northwest Arkansas, AR (XNA) | **$459** | Feb 18–21 | Thu 21:38 | nonstop | +2% |
+| 5 | Washington National, VA (DCA) | **$477** | Jan 28–31 | Thu 18:00 | nonstop | +0% |
+| 6 | Houston, TX (IAH) | **$492** | Feb 11–14 | Fri 05:46 | nonstop | +4% |
+| 7 | Colorado Springs, CO (COS) | **$496** | Feb 25–28 | Thu 19:45 | nonstop | +6% |
+| 8 | Wichita, KS (ICT) | **$516** | Feb 11–14 | Fri 10:51 | 1 | +24% |
+| 9 | Boise, ID (BOI) | **$519** | Jan 28–31 | Thu 19:53 | nonstop | +2% |
+| 10 | New York LaGuardia, NY (LGA) | **$535** | Dec 31–Jan 3 | Fri 07:00 | nonstop | +22% |
+| 11 | Jacksonville, FL (JAX) | **$552** | Jan 14–17 | Fri 11:10 | nonstop | +1% |
+| 12 | Bozeman, MT (BZN) | **$584** | Feb 18–21 | Fri 16:25 | 1 | +23% |
+| 13 | Omaha, NE (OMA) | **$599** | Dec 31–Jan 3 | Thu 18:22 | nonstop | +54% |
+| 14 | Seattle, WA (SEA) | **$612** | Jan 14–17 | Fri 09:00 | nonstop | +28% |
+| 15 | Austin, TX (AUS) | **$902** | Dec 31–Jan 3 | Thu 20:12 | 1 | +99% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -40,10 +53,10 @@ _Updated 2026-12-26 07:43 Chicago time · run 162 · 1400 searches this run_
 |---|---|---|---|
 | San Diego, CA (SAN) | $394 | $335 | ±22% |
 | St. Louis, MO (STL) | $302 | $227 | ±20% |
-| Minneapolis, MN (MSP) | $302 | $227 | ±19% |
 | Wichita, KS (ICT) | $417 | $335 | ±19% |
+| Minneapolis, MN (MSP) | $302 | $227 | ±19% |
 | Cleveland, OH (CLE) | $302 | $227 | ±17% |
-| Seattle, WA (SEA) | $479 | $357 | ±15% |
+| Seattle, WA (SEA) | $479 | $357 | ±16% |
 | Los Angeles, CA (LAX) | $457 | $307 | ±15% |
 | Austin, TX (AUS) | $454 | $355 | ±14% |
 | Manchester, NH (MHT) | $512 | $452 | ±13% |
@@ -55,8 +68,15 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Jan 14–17 | -3% |
-| Dec 31–Jan 3 | +84% |
+| Jan 28–31 | -9% |
+| Feb 4–7 | -6% |
+| Feb 25–28 | -5% |
+| Mar 4–7 | -4% |
+| Feb 18–21 | +0% |
+| Feb 11–14 | +5% |
+| Jan 14–17 | +8% |
+| Jan 7–10 | +20% |
+| Dec 31–Jan 3 | +54% |
 
 ## 🚫 No United flights found
 

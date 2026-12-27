@@ -1,11 +1,11 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-26 18:43 Chicago time · run 163 · 1400 searches this run_
+_Updated 2026-12-27 07:43 Chicago time · run 164 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (84 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (22 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
@@ -21,11 +21,9 @@ _Updated 2026-12-26 18:43 Chicago time · run 163 · 1400 searches this run_
 | 8 | Wichita, KS (ICT) | **$516** | Feb 11–14 | Fri 10:51 | 1 | +24% |
 | 9 | Boise, ID (BOI) | **$519** | Jan 28–31 | Thu 19:53 | nonstop | +2% |
 | 10 | New York LaGuardia, NY (LGA) | **$535** | Dec 31–Jan 3 | Fri 07:00 | nonstop | +22% |
-| 11 | Jacksonville, FL (JAX) | **$552** | Jan 14–17 | Fri 11:10 | nonstop | +1% |
-| 12 | Bozeman, MT (BZN) | **$584** | Feb 18–21 | Fri 16:25 | 1 | +23% |
-| 13 | Omaha, NE (OMA) | **$599** | Dec 31–Jan 3 | Thu 18:22 | nonstop | +54% |
-| 14 | Seattle, WA (SEA) | **$612** | Jan 14–17 | Fri 09:00 | nonstop | +28% |
-| 15 | Austin, TX (AUS) | **$902** | Dec 31–Jan 3 | Thu 20:12 | 1 | +99% |
+| 11 | Bozeman, MT (BZN) | **$584** | Feb 18–21 | Fri 16:25 | 1 | +23% |
+| 12 | Omaha, NE (OMA) | **$599** | Dec 31–Jan 3 | Thu 18:22 | nonstop | +54% |
+| 13 | Seattle, WA (SEA) | **$612** | Jan 14–17 | Fri 09:00 | nonstop | +28% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -74,9 +72,9 @@ _Each fare compared with that city's typical price, then averaged across all cit
 | Mar 4–7 | -4% |
 | Feb 18–21 | +0% |
 | Feb 11–14 | +5% |
-| Jan 14–17 | +8% |
+| Jan 14–17 | +9% |
 | Jan 7–10 | +20% |
-| Dec 31–Jan 3 | +54% |
+| Dec 31–Jan 3 | +37% |
 
 ## 🚫 No United flights found
 

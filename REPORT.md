@@ -1,30 +1,17 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-27 18:43 Chicago time · run 165 · 1400 searches this run_
+_Updated 2026-12-28 07:43 Chicago time · run 166 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (31 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (61 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Washington Dulles, VA (IAD) | **$383** | Mar 4–7 | Thu 21:21 | 1 | +0% |
-| 2 | Des Moines, IA (DSM) | **$417** | Feb 4–7 | Fri 08:55 | nonstop | +4% |
-| 3 | Newark / New York, NJ (EWR) | **$447** | Mar 4–7 | Fri 07:00 | nonstop | +2% |
-| 4 | Northwest Arkansas, AR (XNA) | **$459** | Feb 25–28 | Fri 08:40 | nonstop | +2% |
-| 5 | Washington National, VA (DCA) | **$477** | Jan 28–31 | Thu 18:00 | nonstop | +0% |
-| 6 | Houston, TX (IAH) | **$492** | Feb 11–14 | Fri 05:46 | nonstop | +4% |
-| 7 | Colorado Springs, CO (COS) | **$496** | Feb 25–28 | Thu 19:45 | nonstop | +6% |
-| 8 | Wichita, KS (ICT) | **$516** | Feb 11–14 | Fri 10:51 | 1 | +24% |
-| 9 | Boise, ID (BOI) | **$519** | Jan 28–31 | Thu 19:53 | nonstop | +2% |
-| 10 | New York LaGuardia, NY (LGA) | **$535** | Jan 7–10 | Thu 18:00 | nonstop | +22% |
-| 11 | Bozeman, MT (BZN) | **$584** | Feb 18–21 | Fri 16:25 | 1 | +23% |
-| 12 | Omaha, NE (OMA) | **$599** | Dec 31–Jan 3 | Thu 18:22 | nonstop | +54% |
-| 13 | Seattle, WA (SEA) | **$612** | Jan 14–17 | Fri 09:00 | nonstop | +28% |
-| 14 | Maui, HI (OGG) | **$1,091** | Feb 11–14 | Fri 17:45 | 1 | +20% |
+| 1 | Maui, HI (OGG) | **$1,091** | Feb 11–14 | Fri 17:45 | 1 | +20% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -67,15 +54,7 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Jan 28–31 | -9% |
-| Feb 4–7 | -6% |
-| Feb 25–28 | -5% |
-| Mar 4–7 | -4% |
-| Feb 18–21 | +0% |
-| Jan 14–17 | +9% |
-| Feb 11–14 | +10% |
-| Jan 7–10 | +20% |
-| Dec 31–Jan 3 | +37% |
+| Feb 11–14 | +11% |
 
 ## 🚫 No United flights found
 

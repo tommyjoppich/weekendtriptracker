@@ -1,17 +1,20 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-28 07:43 Chicago time · run 166 · 1400 searches this run_
+_Updated 2026-12-28 18:44 Chicago time · run 167 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (61 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (40 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Maui, HI (OGG) | **$1,091** | Feb 11–14 | Fri 17:45 | 1 | +20% |
+| 1 | Denver, CO (DEN) | **$423** | Jan 28–31 | Thu 20:20 | nonstop | +1% |
+| 2 | Newark / New York, NJ (EWR) | **$447** | Feb 11–14 | Thu 20:12 | nonstop | +2% |
+| 3 | San Francisco, CA (SFO) | **$546** | Jan 21–24 | Thu 18:05 | nonstop | +1% |
+| 4 | Maui, HI (OGG) | **$1,091** | Feb 11–14 | Fri 17:45 | 1 | +20% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -54,7 +57,9 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Feb 11–14 | +11% |
+| Jan 28–31 | -3% |
+| Jan 21–24 | -2% |
+| Feb 11–14 | +5% |
 
 ## 🚫 No United flights found
 

@@ -1,20 +1,34 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-29 07:43 Chicago time · run 168 · 1400 searches this run_
+_Updated 2026-12-29 18:43 Chicago time · run 169 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (30 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (53 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+
+## 🔥 Deals right now
+
+| Destination | Weekend | Price | Typical | Off | Flight |
+|---|---|---|---|---|---|
+| Los Angeles, CA (LAX) | Feb 25–28 | **$317** | $519 | 39% | Fri 12:55→15:25 nonstop |
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Denver, CO (DEN) | **$423** | Jan 28–31 | Thu 20:20 | nonstop | +1% |
-| 2 | Newark / New York, NJ (EWR) | **$447** | Feb 11–14 | Thu 20:12 | nonstop | +2% |
-| 3 | San Francisco, CA (SFO) | **$546** | Jan 21–24 | Thu 18:05 | nonstop | +1% |
-| 4 | St. Louis, MO (STL) | **$615** | Dec 31–Jan 3 | Fri 09:00 | nonstop | +104% |
+| 1 | Los Angeles, CA (LAX) | **$317** | Feb 25–28 | Fri 12:55 | nonstop | -31% |
+| 2 | Detroit, MI (DTW) | **$377** | Feb 11–14 | Fri 07:16 | nonstop | +4% |
+| 3 | Washington Dulles, VA (IAD) | **$383** | Feb 4–7 | Thu 21:30 | 1 | +0% |
+| 4 | Denver, CO (DEN) | **$423** | Jan 28–31 | Thu 20:20 | nonstop | +1% |
+| 5 | Newark / New York, NJ (EWR) | **$447** | Feb 11–14 | Thu 20:12 | nonstop | +2% |
+| 6 | New York LaGuardia, NY (LGA) | **$447** | Feb 25–28 | Thu 18:00 | nonstop | +2% |
+| 7 | Houston, TX (IAH) | **$477** | Feb 11–14 | Thu 20:21 | nonstop | +1% |
+| 8 | Washington National, VA (DCA) | **$477** | Feb 18–21 | Thu 18:00 | nonstop | +0% |
+| 9 | Austin, TX (AUS) | **$481** | Jan 28–31 | Thu 19:58 | nonstop | +6% |
+| 10 | Orlando, FL (MCO) | **$497** | Feb 25–28 | Fri 12:59 | nonstop | +0% |
+| 11 | San Francisco, CA (SFO) | **$546** | Jan 21–24 | Thu 18:05 | nonstop | +1% |
+| 12 | St. Louis, MO (STL) | **$615** | Dec 31–Jan 3 | Fri 09:00 | nonstop | +104% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -57,10 +71,16 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Jan 28–31 | -3% |
-| Jan 21–24 | -2% |
+| Mar 4–7 | -2% |
+| Jan 28–31 | -2% |
+| Feb 4–7 | -1% |
+| Feb 18–21 | -1% |
+| Feb 25–28 | -1% |
+| Jan 21–24 | +0% |
 | Feb 11–14 | +0% |
-| Dec 31–Jan 3 | +55% |
+| Jan 7–10 | +16% |
+| Dec 31–Jan 3 | +20% |
+| Jan 14–17 | +20% |
 
 ## 🚫 No United flights found
 

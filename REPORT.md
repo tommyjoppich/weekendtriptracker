@@ -1,11 +1,11 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-30 07:43 Chicago time · run 170 · 1400 searches this run_
+_Updated 2026-12-30 18:43 Chicago time · run 171 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (28 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (38 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 🔥 Deals right now
 
@@ -20,12 +20,12 @@ _Updated 2026-12-30 07:43 Chicago time · run 170 · 1400 searches this run_
 | 1 | Los Angeles, CA (LAX) | **$317** | Feb 25–28 | Fri 12:55 | nonstop | -31% |
 | 2 | Detroit, MI (DTW) | **$377** | Feb 11–14 | Fri 07:16 | nonstop | +4% |
 | 3 | Washington Dulles, VA (IAD) | **$383** | Feb 4–7 | Thu 21:30 | 1 | +0% |
-| 4 | Newark / New York, NJ (EWR) | **$447** | Feb 11–14 | Fri 12:41 | nonstop | +2% |
-| 5 | New York LaGuardia, NY (LGA) | **$447** | Feb 11–14 | Thu 18:29 | nonstop | +2% |
-| 6 | Houston, TX (IAH) | **$477** | Feb 11–14 | Thu 20:21 | nonstop | +1% |
+| 4 | Newark / New York, NJ (EWR) | **$447** | Feb 11–14 | Thu 20:12 | nonstop | +2% |
+| 5 | New York LaGuardia, NY (LGA) | **$447** | Feb 25–28 | Thu 18:00 | nonstop | +2% |
+| 6 | Houston, TX (IAH) | **$477** | Mar 4–7 | Thu 20:20 | nonstop | +1% |
 | 7 | Washington National, VA (DCA) | **$477** | Feb 18–21 | Thu 18:00 | nonstop | +0% |
 | 8 | Austin, TX (AUS) | **$481** | Jan 28–31 | Thu 19:58 | nonstop | +6% |
-| 9 | Orlando, FL (MCO) | **$497** | Jan 28–31 | Fri 13:08 | nonstop | +0% |
+| 9 | Orlando, FL (MCO) | **$497** | Feb 18–21 | Fri 12:59 | nonstop | +0% |
 | 10 | San Francisco, CA (SFO) | **$549** | Jan 28–31 | Fri 14:33 | nonstop | +2% |
 | 11 | Denver, CO (DEN) | **$597** | Jan 14–17 | Fri 07:00 | nonstop | +43% |
 | 12 | St. Louis, MO (STL) | **$615** | Dec 31–Jan 3 | Fri 09:00 | nonstop | +104% |

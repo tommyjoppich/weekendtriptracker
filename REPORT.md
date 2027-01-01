@@ -1,17 +1,21 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2026-12-31 07:43 Chicago time · run 172 · 1400 searches this run_
+_Updated 2026-12-31 18:43 Chicago time · run 173 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (24 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (47 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Columbus, OH (CMH) | **$591** | Jan 7–10 | Thu 19:55 | nonstop | +34% |
+| 1 | Nashville, TN (BNA) | **$457** | Jan 21–24 | Fri 12:29 | nonstop | +8% |
+| 2 | Tampa, FL (TPA) | **$461** | Feb 25–28 | Fri 07:05 | nonstop | +2% |
+| 3 | Portland, OR (PDX) | **$557** | Jan 21–24 | Fri 16:15 | nonstop | +10% |
+| 4 | Columbus, OH (CMH) | **$591** | Jan 7–10 | Thu 19:55 | nonstop | +34% |
+| 5 | Salt Lake City, UT (SLC) | **$610** | Feb 4–7 | Thu 19:55 | nonstop | +15% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -54,7 +58,13 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Jan 7–10 | +25% |
+| Mar 4–7 | -5% |
+| Jan 21–24 | -3% |
+| Feb 25–28 | -1% |
+| Feb 4–7 | -0% |
+| Jan 28–31 | +16% |
+| Dec 31–Jan 3 | +19% |
+| Jan 7–10 | +47% |
 
 ## 🚫 No United flights found
 

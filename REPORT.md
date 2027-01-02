@@ -1,25 +1,27 @@
 # 🗺️ United weekend trips from Chicago (ORD)
 
 Leave Thu after 6 PM or Fri before 6 PM · back Sun by 10 PM · United only · regular Economy · next 10 weekends
-_Updated 2027-01-01 07:43 Chicago time · run 174 · 1400 searches this run_
+_Updated 2027-01-01 18:43 Chicago time · run 175 · 1400 searches this run_
 
 **📍 Interactive map:** see `docs/index.html` (link in README once GitHub Pages is on).
 
-> ⚠️ Google blocked most of the latest check (23 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
+> ⚠️ Google blocked most of the latest check (42 of 1400 searches failed). Prices below are the most recent good ones (last full check 2026-12-15 18:43).
 
 ## 💸 Cheapest right now
 
 | # | Destination | Price | Best weekend | Leave | Stops | vs. typical |
 |---|---|---|---|---|---|---|
-| 1 | Hartford, CT (BDL) | **$444** | Feb 11–14 | Thu 18:15 | nonstop | -7% |
-| 2 | Baltimore, MD (BWI) | **$456** | Feb 4–7 | Fri 11:17 | nonstop | -4% |
-| 3 | Nashville, TN (BNA) | **$457** | Mar 4–7 | Fri 06:50 | nonstop | +8% |
-| 4 | Tampa, FL (TPA) | **$461** | Mar 4–7 | Thu 18:29 | nonstop | +2% |
-| 5 | Colorado Springs, CO (COS) | **$490** | Jan 28–31 | Fri 13:05 | 1 | +5% |
-| 6 | Boise, ID (BOI) | **$530** | Jan 21–24 | Fri 09:02 | 1 | +4% |
-| 7 | Portland, OR (PDX) | **$557** | Jan 21–24 | Fri 16:15 | nonstop | +10% |
-| 8 | Columbus, OH (CMH) | **$591** | Jan 7–10 | Thu 19:55 | nonstop | +34% |
-| 9 | Salt Lake City, UT (SLC) | **$610** | Feb 4–7 | Thu 19:55 | nonstop | +15% |
+| 1 | Cleveland, OH (CLE) | **$311** | Feb 11–14 | Thu 18:17 | nonstop | +3% |
+| 2 | Hartford, CT (BDL) | **$444** | Feb 11–14 | Thu 18:15 | nonstop | -7% |
+| 3 | Baltimore, MD (BWI) | **$456** | Feb 4–7 | Fri 11:17 | nonstop | -4% |
+| 4 | Nashville, TN (BNA) | **$457** | Jan 21–24 | Fri 12:29 | nonstop | +8% |
+| 5 | Tampa, FL (TPA) | **$461** | Feb 25–28 | Fri 07:05 | nonstop | +2% |
+| 6 | Colorado Springs, CO (COS) | **$490** | Jan 28–31 | Fri 13:05 | 1 | +5% |
+| 7 | Boise, ID (BOI) | **$530** | Jan 21–24 | Fri 09:02 | 1 | +4% |
+| 8 | Portland, OR (PDX) | **$557** | Jan 21–24 | Fri 16:15 | nonstop | +10% |
+| 9 | Columbus, OH (CMH) | **$591** | Jan 7–10 | Thu 19:55 | nonstop | +34% |
+| 10 | Salt Lake City, UT (SLC) | **$610** | Feb 4–7 | Thu 19:55 | nonstop | +15% |
+| 11 | New Orleans, LA (MSY) | **$664** | Jan 14–17 | Fri 14:24 | 1 | +40% |
 
 ## 🏆 Consistently cheap (lowest typical price)
 
@@ -62,13 +64,13 @@ _Each fare compared with that city's typical price, then averaged across all cit
 
 | Weekend | vs. typical |
 |---|---|
-| Feb 11–14 | -14% |
-| Jan 21–24 | -6% |
+| Feb 11–14 | -16% |
 | Mar 4–7 | -5% |
+| Jan 21–24 | -4% |
 | Feb 4–7 | -4% |
 | Feb 25–28 | -1% |
 | Jan 28–31 | +2% |
-| Jan 14–17 | +14% |
+| Jan 14–17 | +11% |
 | Jan 7–10 | +47% |
 
 ## 🚫 No United flights found
